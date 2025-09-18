@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "ah-mform-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/ahMform/AhMformWebPart.js",
+          "manifest": "./src/webparts/ahMform/AhMformWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "AhMformWebPartStrings": "lib/webparts/ahMform/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "ahm-timemaintenance-client-side-solution",
+    "id": "500509cf-6bd3-44fa-82fc-0200fd8cefcb",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "AHMTimemaintenance description"
+      },
+      "longDescription": {
+        "default": "AHMTimemaintenance description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "ahm-timemaintenance Feature",
+        "description": "The feature that activates elements of the ahm-timemaintenance solution.",
+        "id": "98828906-5008-4ed5-a1d2-48d1740f2696",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/ahm-timemaintenance.sppkg"
+  }
+}
